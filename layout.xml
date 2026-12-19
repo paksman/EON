@@ -47,88 +47,71 @@
                 <button text="RTS 1" onTap="rts1" />
                 <button text="RTS 2" onTap="rts2" />
                 <button text="RTV 1" onTap="rtv1" />
-                <button text="PRVA" onTap="prva" />
+                <button text="RTV 2" onTap="rtv2" />
         </row>
 
         <row>
+                <button text="PRVA" onTap="prva" />
                 <button text="PINK" onTap="pink" />
                 <button text="B92" onTap="b92" />
                 <button text="HAPPY" onTap="happy" />
                 <button text="NOVA S" onTap="ns" />
-                <button text="KURIR TV" onTap="kurtv" />
         </row>
 
         <row>
                 <button text="N1" onTap="n1" />
-                <button text="INFORMER TV" onTap="infrmtv" />
+                <button text="INSAJDER" onTap="insajdertv" />
                 <button text="K1" onTap="tvk1" />
-                <button text="TANJUG" onTap="tanj" />
-                <button text="EURONEWS SERBIA" onTap="euronews" />
+                <button text="UNA" onTap="una" />
+                <button text="VESTI" onTap="vesti" />
         </row>
 
         <row>
-                <button text="VESTI" onTap="vesti" />
-                <button text="RTV 2" onTap="rtv2" />
+                <button text="KURIR TV" onTap="kurtv" />
                 <button text="BLIC TV" onTap="blic" />
                 <button text="NARODNA TV" onTap="narodnatv" />
                 <button text="CINESTAR TV 1" onTap="cinestartv1" />
-        </row>
-
-        <row>
-                <button text="INSAJDER" onTap="insajdertv" />
-                <button text="NEWSMAX BALKANS" onTap="nmb" />
-                <button text="BLOOMBERG ADRIA" onTap="blma" />
-                <button text="RTS 3" onTap="rts3" />
                 <button text="RED TV" onTap="redtv" />
         </row>
-</tab>
-      <tab text="2">
-        <row>
-                <button text="RTL televizija" onTap="rtlcro" />
-                <button text="NOVA TV (HR)" onTap="novahr" />
-                <button text="UNA" onTap="una" />
-                <button text="STUDIO B" onTap="studiob" />
-                <button text="STAR" onTap="star" />
-        </row>
 
         <row>
+                <button text="STAR" onTap="star" />
                 <button text="STAR LIFE" onTap="starlife" />
                 <button text="STAR CRIME" onTap="starcrime" />
                 <button text="STAR MOVIES" onTap="starmovies" />
                 <button text="SUPERSTAR TV" onTap="sstv" />
-                <button text="SUPERSTAR TV 2" onTap="sstv2" />
-        </row>
-
-        <row>
-                <button text="SUPERSTAR TV 3" onTap="sstv3" />
-                <button text="DIVA" onTap="diva" />
-                <button text="NOVA SERIES" onTap="nseries" />
-                <button text="VIASAT KINO" onTap="vk" />
-                <button text="AMC" onTap="amchd" />
-        </row>
-
-        <row>
-                <button text="EPIC DRAMA" onTap="epicdrama" />
-                <button text="AXN" onTap="axn" />
-                <button text="AXN SPIN" onTap="axnspin" />
-                <button text="FILMBOX+ HITS" onTap="fbphits" />
-                <button text="FILMBOX+ EMOTION" onTap="fbpemotion" />
-        </row>
-
-        <row>
-                <button text="FILMBOX LOVECRIME" onTap="fbplovecrime" />
-                <button text="DIZI" onTap="dizi" />
-                <button text="CINEMANIA" onTap="cinemania" />
-                <button text="Cinestar Premier 1" onTap="cp1" />
-                <button text="Cinestar Premier 2" onTap="cp2" />
         </row>
 </tab>
-      <tab text="3">
+      <tab text="2">
         <row>
+                <button text="SUPERSTAR TV 2" onTap="sstv2" />
+                <button text="SUPERSTAR TV 3" onTap="sstv3" />
                 <button text="CINESTAR TV 2" onTap="ctv2" />
                 <button text="CINESTAR TV Action and Thriller" onTap="cinact" />
                 <button text="CINESTAR TV Fantasy" onTap="cinfnt" />
+        </row>
+
+        <row>
                 <button text="CINESTAR TV Comedy and Family" onTap="cincmd" />
+                <button text="Cinestar Premier 1" onTap="cp1" />
+                <button text="Cinestar Premier 2" onTap="cp2" />
+                <button text="DIVA" onTap="diva" />
+                <button text="VIASAT KINO" onTap="vk" />
+        </row>
+
+        <row>
+                <button text="AMC" onTap="amchd" />
+                <button text="EPIC DRAMA" onTap="epicdrama" />
+                <button text="AXN" onTap="axn" />
+                <button text="AXN SPIN" onTap="axnspin" />
+                <button text="NOVA SERIES" onTap="nseries" />
+        </row>
+
+        <row>
+                <button text="FILMBOX+ HITS" onTap="fbphits" />
+                <button text="FILMBOX+ EMOTION" onTap="fbpemotion" />
+                <button text="FILMBOX LOVECRIME" onTap="fbplovecrime" />
+                <button text="DIZI" onTap="dizi" />
                 <button text="Pickbox TV" onTap="pbtv" />
         </row>
 
@@ -136,209 +119,206 @@
                 <button text="Russian Kino" onTap="rsk" />
                 <button text="SCI FI" onTap="scifi" />
                 <button text="SHORTSTV HD" onTap="shorts" />
-                <button text="HYPE TV" onTap="hypetv" />
                 <button text="KLASIK TV" onTap="klasik" />
-
-        </row>
-
-        <row>
                 <button text="RTS DRAMA" onTap="rtsdr" />
+        </row>
+</tab>
+      <tab text="3">
+        <row>
+                <button text="HYPE TV" onTap="hypetv" />
+                <button text="CINEMANIA" onTap="cinemania" />
                 <button text="PRVA PLUS" onTap="prvaplus" />
                 <button text="PRVA LIFE" onTap="prvalife" />
                 <button text="PRVA KICK" onTap="prvakick" />
-                <button text="PRVA WORLD" onTap="prvaworld" />
         </row>
 
         <row>
+                <button text="PRVA WORLD" onTap="prvaworld" />
                 <button text="PRVA MAX" onTap="prvamax" />
                 <button text="PRVA FILES" onTap="prvafiles" />
                 <button text="PINK PREMIUM" onTap="pinkpremium" />
                 <button text="PINK WORLD CINEMA" onTap="pinkworldcinema" />
-                <button text="PINK CLASSIC" onTap="pinkclassic" />
-
         </row>
 
         <row>
+                <button text="PINK CLASSIC" onTap="pinkclassic" />
                 <button text="PINK MOVIES" onTap="pinkmovies" />
                 <button text="PINK FAMILY" onTap="pinkfamily" />
                 <button text="PINK COMEDY" onTap="pinkcommedy" />
                 <button text="PINK ROMANCE" onTap="pinkromance" />
-                <button text="PINK FILM" onTap="pinkfilm" />
         </row>
-        </tab>
-      <tab text="4">
+
         <row>
+                <button text="PINK FILM" onTap="pinkfilm" />
                 <button text="PINK SERIJE" onTap="pinkserije" />
                 <button text="PINK ACTION" onTap="pinkaction" />
                 <button text="PINK THRILLER" onTap="pinkthriller" />
                 <button text="PINK WESTERN" onTap="pinkwestern" />
-                <button text="PINK Sci-Fi and FANTASY" onTap="pinkscifi" />
         </row>
 
         <row>
+                <button text="PINK Sci-Fi and FANTASY" onTap="pinkscifi" />
                 <button text="PINK CRIME and MISTERY" onTap="pinkcrime" />
                 <button text="PINK HORROR" onTap="pinkhorror" />
                 <button text="Pink Soap" onTap="pinksoap" />
                 <button text="HBO" onTap="hbo" />
-                <button text="HBO 2" onTap="hbo2" />
         </row>
-
+        </tab>
+      <tab text="4">
         <row>
+                <button text="HBO 2" onTap="hbo2" />
                 <button text="HBO 3" onTap="hbo3" />
                 <button text="Cinemax" onTap="cinemax" />
                 <button text="Cinemax 2" onTap="cinemax2" />
                 <button text="ARENA 1X2" onTap="arena1x2" />
-                <button text="ARENA SPORT 1" onTap="as1" />
         </row>
 
         <row>
+                <button text="ARENA SPORT 1" onTap="as1" />
                 <button text="ARENA SPORT 2" onTap="as2" />
                 <button text="ARENA SPORT 3" onTap="as3" />
                 <button text="ARENA SPORT 4" onTap="as4" />
                 <button text="ARENA SPORT 5" onTap="as5" />
-                <button text="ARENA SPORT 6" onTap="as6" />
         </row>
 
         <row>
+                <button text="ARENA SPORT 6" onTap="as6" />
                 <button text="ARENA SPORT 7" onTap="as7" />
                 <button text="ARENA SPORT 8" onTap="as8" />
                 <button text="ARENA SPORT 9" onTap="as9" />
                 <button text="ARENA SPORT 10" onTap="as10" />
+        </row>
+
+        <row>
                 <button text="ARENA PREMIUM 1" onTap="ap1" />
+                <button text="ARENA PREMIUM 2" onTap="ap2" />
+                <button text="ARENA PREMIUM 3" onTap="ap3" />
+                <button text="ARENA PREMIUM 4" onTap="ap4" />
+                <button text="ARENA PREMIUM 5" onTap="ap5" />
+        </row>
+
+        <row>
+                <button text="ADRENALIN" onTap="adr" />
+                <button text="ARENA FIGHT" onTap="af" />
+                <button text="ARENA TENIS" onTap="ats" />
+                <button text="EUROSPORT 1 HD" onTap="es1" />               
+                <button text="EUROSPORT 2 HD" onTap="es2" />
         </row>
 
         </tab>
         <tab text="5">
 
         <row>
-                <button text="ARENA PREMIUM 2" onTap="ap2" />
-                <button text="ARENA PREMIUM 3" onTap="ap3" />
-                <button text="ARENA PREMIUM 4" onTap="ap4" />
-                <button text="ARENA PREMIUM 5" onTap="ap5" />
-                <button text="ADRENALIN" onTap="adr" />
-        </row>
-        <row>
-                <button text="ARENA FIGHT" onTap="af" />
-                <button text="ARENA TENIS" onTap="ats" />
-                <button text="EUROSPORT 1 HD" onTap="es1" />               
-                <button text="EUROSPORT 2 HD" onTap="es2" />
                 <button text="Premier League TV" onTap="pltv" />
-        </row>
-
-        <row>
                 <button text="Fast and Fun Box HD" onTap="ffbox" />
                 <button text="GINX TV" onTap="ginx" />
                 <button text="ARENA ESPORT" onTap="arenaesp" />
                 <button text="NICKELODEON" onTap="nickelodeon" />
-                <button text="NICK JR" onTap="nickjr" />               
         </row>
-
         <row>
+                <button text="NICK JR" onTap="nickjr" />   
                 <button text="DISNEY" onTap="disney" />
                 <button text="DISNEY JUNIOR" onTap="disneyjunior" />
                 <button text="BABYTV" onTap="babytv" />
-                <button text="JIM JAM" onTap="jimjam" />
-                <button text="MINIMAX" onTap="minimax" />
+                <button text="JIM JAM" onTap="jimjam" />            
         </row>
 
         <row>
+                <button text="MINIMAX" onTap="minimax" />
                 <button text="NICKELODEON (engl.)" onTap="nickelodeonhd" />               
                 <button text="NICKTOONS" onTap="nicktoons" />
                 <button text="CARTOONITO" onTap="cartoonito" />
                 <button text="CARTOON NETWORK" onTap="cartoonnetwork" />
+        </row>
+
+        <row>
                 <button text="DEXY TV" onTap="dexy" />
+                <button text="KAZBUKA" onTap="kaz" />
+                <button text="PINK KIDS" onTap="pkds" />               
+                <button text="PINK SUPER KIDS" onTap="pskds" />
+                <button text="IDJ KIDS" onTap="idjkds" />
+        </row>
+
+        <row>
+                <button text="PIKABOO" onTap="pikaboo" />
+                <button text="Da Vinci" onTap="davinci" />
+                <button text="HISTORY" onTap="history" />
+                <button text="VIASAT HISTORY" onTap="viasathistory" />
+                <button text="NATIONAL GEOGRAPHIC" onTap="natg" />
         </row>
         </tab>
       <tab text="6">
 
         <row>
-                <button text="KAZBUKA" onTap="kaz" />
-                <button text="PINK KIDS" onTap="pkds" />               
-                <button text="PINK SUPER KIDS" onTap="pskds" />
-                <button text="IDJ KIDS" onTap="idjkds" />
-                <button text="PIKABOO" onTap="pikaboo" />
-        </row>
-        <row>
-                <button text="Da Vinci" onTap="davinci" />
-                <button text="HISTORY" onTap="history" />
-                <button text="VIASAT HISTORY" onTap="viasathistory" />
-                <button text="NATIONAL GEOGRAPHIC" onTap="natg" />
-                <button text="Nat Geo Wild HD" onTap="wild" />               
-        </row>
-
-        <row>
+                <button text="Nat Geo Wild HD" onTap="wild" /> 
                 <button text="BBC EARTH" onTap="bbcearth" />
                 <button text="ANIMAL PLANET" onTap="apl" />
                 <button text="DISCOVERY" onTap="discovery" />
-                <button text="VIASAT NATURE" onTap="viasatnature" />
-                <button text="VIASAT EXPLORE" onTap="viasatexplore" />
+                <button text="VIASAT NATURE" onTap="viasatnature" />              
         </row>
-
         <row>
+                <button text="VIASAT EXPLORE" onTap="viasatexplore" />
                 <button text="BALKAN TRIP" onTap="blkntrp" />
                 <button text="BRAINZ" onTap="brainz" />
                 <button text="LOV I RIBOLOV" onTap="lr" />
-                <button text="RTS NAUKA" onTap="rtsnauka" />
-                <button text="RTS POLETARAC" onTap="rtspolet" />
+                <button text="RTS 3" onTap="rts3" />
         </row>
 
         <row>
+                <button text="RTS NAUKA" onTap="rtsnauka" />
+                <button text="RTS POLETARAC" onTap="rtspolet" />
                 <button text="RTS TREZOR" onTap="rtstrez" />
                 <button text="RTS ŽIVOT" onTap="rtsziv" />
                 <button text="HISTORY 2" onTap="history2" />
+        </row>
+
+        <row>
                 <button text="CRIME+INVESTIGATION" onTap="crimeinv" />
                 <button text="INVESTIGATION DISCOVERY" onTap="id" />
+                <button text="Viasat True Crime" onTap="vtc" />
+                <button text="DOX TV" onTap="dox" />
+                <button text="PINK PEDIA" onTap="pinkpedia" />
+        </row>
+
+        <row>
+                <button text="TRAVELXP" onTap="travelxp" />
+                <button text="ZTV" onTap="ztv" />
+                <button text="TRAVEL CHANNEL" onTap="travel" />
+                <button text="24KITCHEN" onTap="kitchen24" />
+                <button text="KITCHEN TV" onTap="kitchentv" />
         </row>
         </tab>
       <tab text="7">
 
         <row>
-                <button text="Viasat True Crime" onTap="vtc" />
-                <button text="DOX TV" onTap="dox" />
-                <button text="PINK PEDIA" onTap="pinkpedia" />
-                <button text="TRAVELXP" onTap="travelxp" />
-                <button text="TRAVEL CHANNEL" onTap="travel" />
-        </row>
-        <row>
-                <button text="24KITCHEN" onTap="kitchen24" />
-                <button text="KITCHEN TV" onTap="kitchentv" />
                 <button text="PINK KUVAR" onTap="pinkkuvar" />
                 <button text="TLC" onTap="tlc" />
                 <button text="E!" onTap="e" />
-        </row>
-
-        <row>
                 <button text="Trace Sport Star" onTap="tracesports" />
-                <button text="TURIZAM TV" onTap="ttv" />
                 <button text="HGTV" onTap="hgtv" />
+        </row>
+        <row>
                 <button text="RTL CROATIA WORLD" onTap="rtlcw" />
                 <button text="FTV" onTap="fashion" />
-        </row>
-
-        <row>
                 <button text="Pink Style" onTap="pinkstyle" />
                 <button text="Pink Fashion" onTap="pinkfashion" />
                 <button text="Yachting TV" onTap="yachting" />
-                <button text="FRONT" onTap="front" />
-                <button text="PINK REALITY" onTap="pinkreality" />
         </row>
 
         <row>
+                <button text="FRONT" onTap="front" />
+                <button text="PINK REALITY" onTap="pinkreality" />
                 <button text="PINK PLUS" onTap="pinkplus" />
                 <button text="PINK WORLD" onTap="pinkworld" />
                 <button text="Ha ha" onTap="haha" />
-                <button text="Lol" onTap="lol" />
-                <button text="Pink Zabava" onTap="pinkzabava" />
         </row>
-        </tab>
-      <tab text="8">
 
         <row>
+                <button text="Lol" onTap="lol" />
+                <button text="Pink Zabava" onTap="pinkzabava" />
                 <button text="KTV Zrenjanin" onTap="ktv" />
-                <button text="Sremska TV" onTap="sremskatv" />
-                <button text="TV Santos" onTap="santos" />
-                <button text="TV PANNON" onTap="panontv" />
-                <button text="TV K23" onTap="k23" />
+                <button text="INFORMER TV" onTap="infrmtv" />
+                <button text="TANJUG" onTap="tanj" />
         </row>
 
         <row>
@@ -348,35 +328,35 @@
                 <button text="TV BELLE AMIE" onTap="belleamie" />
                 <button text="PALMA" onTap="palma" />
         </row>
+        </tab>
+      <tab text="8">
 
         <row>
                 <button text="TV Zona Plus" onTap="zona" />
                 <button text="AGRO TV" onTap="agrotv" />
                 <button text="Televizija V5" onTap="v5" />
                 <button text="VA Plus" onTap="vaplus" />
-                <button text="TV AS" onTap="tvas" />
+                <button text="TV MACVA" onTap="macva" />
         </row>
 
         <row>
+                <button text="TV AS" onTap="tvas" />
                 <button text="TV Kragujevac" onTap="kragujevac" />
                 <button text="TV Kruševac" onTap="krusevac" />
                 <button text="TV Jefimija" onTap="jefimija" />
                 <button text="Televizija Plus" onTap="tvpluskrusevac" />
-                <button text="Televizija 5" onTap="tv5uzice" />
         </row>
 
         <row>
+                <button text="Televizija 5" onTap="tv5uzice" />
                 <button text="TV Most" onTap="most" />
                 <button text="TV Melos" onTap="melos" />
                 <button text="TV Trstenik" onTap="trst" />
                 <button text="Vrnjačka Banja" onTap="vrb" />
-                <button text="TV K-1" onTap="k1" />
         </row>
-        </tab>
-      <tab text="9">
 
         <row>
-                <button text="TV LESKOVAC" onTap="leskovac" />
+                <button text="TV K-1" onTap="k1" />
                 <button text="NIŠ TV" onTap="nistv" />
                 <button text="RTV Novi Pazar" onTap="novipazar" />
                 <button text="Sandžak TV" onTap="san" />
@@ -387,8 +367,18 @@
                 <button text="DTV" onTap="dtv" />
                 <button text="RTV KV" onTap="rtvkv" />
                 <button text="LAV plus" onTap="lavplus" />
+                <button text="Sremska TV" onTap="sremskatv" />
+                <button text="TV Santos" onTap="santos" />
+        </row>
+        </tab>
+      <tab text="9">
+
+        <row>
+                <button text="TV PANNON" onTap="panontv" />
+                <button text="TV K23" onTap="k23" />
                 <button text="K::CN 1" onTap="kcn1" />
                 <button text="K::CN 3" onTap="kcn3" />
+                <button text="STUDIO B" onTap="studiob" />
         </row>
 
         <row>
@@ -400,18 +390,26 @@
         </row>
 
         <row>
+                <button text="RTL televizija" onTap="rtlcro" />
                 <button text="N1 HR" onTap="n1hr" />
+                <button text="NOVA TV (HR)" onTap="novahr" />
                 <button text="NOVA BIH" onTap="novabh" />
                 <button text="N1 BH" onTap="n1bh" />
-                <button text="O KANAL" onTap="okanal" />
-                <button text="NOVA M" onTap="novam" />
         </row>
 
         <row>
+                <button text="O KANAL" onTap="okanal" />
+                <button text="NOVA M" onTap="novam" />
                 <button text="TV VIJESTI" onTap="vijesti" />
                 <button text="TV E" onTap="tve" />
                 <button text="TV MNE" onTap="mne" />
+        </row>
+
+        <row>
                 <button text="NOVA TELEVISION (BUL)" onTap="novabg" />
+                <button text="EURONEWS SERBIA" onTap="euronews" />
+                <button text="NEWSMAX BALKANS" onTap="nmb" />
+                <button text="BLOOMBERG ADRIA" onTap="blma" />
                 <button text="CNN" onTap="cnn" />
         </row>
         </tab>
