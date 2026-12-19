@@ -176,9 +176,19 @@ actions.rtv1 = function()
         ms.moveto(1920,1080);
 end
 
+--@help kanal_RTV2
+actions.rtv2 = function()
+        ms.moveto(130,560);
+        os.sleep (500);
+	   ms.vscroll(1000);
+        os.sleep (50);
+        ms.click();
+        ms.moveto(1920,1080);
+end
+
 --@help kanal_PRVA
 actions.prva = function()
-	   ms.moveto(130,560);
+	   ms.moveto(130,700);
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
@@ -188,7 +198,7 @@ end
 
 --@help kanal_PINK
 actions.pink = function()
-        ms.moveto(130,700);
+        ms.moveto(130,840);
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
@@ -198,9 +208,11 @@ end
 
 --@help kanal_B92
 actions.b92 = function()
-        ms.moveto(130,850);
+        ms.moveto(130,205);
         os.sleep (500);
-	 ms.vscroll(1000);
+	   ms.vscroll(1000);
+        os.sleep (50);
+        ms.vscroll(-19);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -212,7 +224,7 @@ actions.happy = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-19);
+        ms.vscroll(-22);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -220,18 +232,6 @@ end
 
 --@help kanal_NOVA_S
 actions.ns = function()
-	   ms.moveto(130,205);
-        os.sleep (500);
-	   ms.vscroll(1000);
-        os.sleep (50);
-        ms.vscroll(-23);
-        os.sleep (50);
-        ms.click();
-        ms.moveto(1920,1080);
-end
-
---@help kanal_KURIR_TV
-actions.kurtv = function()
 	   ms.moveto(130,205);
         os.sleep (500);
 	   ms.vscroll(1000);
@@ -254,13 +254,13 @@ actions.n1 = function()
         ms.moveto(1920,1080);
 end
 
---@help kanal_INFORMER_TV
-actions.infrmtv = function()
+--@help kanal_INSAJDER_TV
+actions.insajdertv = function()
         ms.moveto(130,205);
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-32);
+	   ms.vscroll(-32);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -278,25 +278,13 @@ actions.tvk1 = function()
         ms.moveto(1920,1080);
 end
 
---@help kanal_TANJUG
-actions.tanj = function()
+--@help kanal_UNA
+actions.una = function()
         ms.moveto(130,205);
         os.sleep (500);
-	ms.vscroll(1000);
+	   ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-38);
-        os.sleep (50);
-        ms.click();
-        ms.moveto(1920,1080);
-end
-
---@help kanal_EURONEWS
-actions.euronews = function()
-        ms.moveto(130,205);
-        os.sleep (500);
-	ms.vscroll(1000);
-        os.sleep (50);
-        ms.vscroll(-41);
+	   ms.vscroll(-38);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -308,19 +296,19 @@ actions.vesti = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-	   ms.vscroll(-44);
+	   ms.vscroll(-41);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
 end
 
---@help kanal_RTV2
-actions.rtv2 = function()
-        ms.moveto(130,205);
+--@help kanal_KURIR_TV
+actions.kurtv = function()
+	   ms.moveto(130,205);
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-	   ms.vscroll(-47);
+        ms.vscroll(-45);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -332,7 +320,7 @@ actions.blic = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-	   ms.vscroll(-51);
+	   ms.vscroll(-48);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -344,7 +332,7 @@ actions.narodnatv = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-	   ms.vscroll(-54);
+	   ms.vscroll(-51);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -356,55 +344,7 @@ actions.cinestartv1 = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-	   ms.vscroll(-57);
-        os.sleep (50);
-        ms.click();
-        ms.moveto(1920,1080);
-end
-
---@help kanal_INSAJDER_TV
-actions.insajdertv = function()
-        ms.moveto(130,205);
-        os.sleep (500);
-	   ms.vscroll(1000);
-        os.sleep (50);
-	   ms.vscroll(-61);
-        os.sleep (50);
-        ms.click();
-        ms.moveto(1920,1080);
-end
-
---@help kanal_NEWSMAX_BALKANS
-actions.nmb = function()
-        ms.moveto(130,205);
-        os.sleep (500);
-	   ms.vscroll(1000);
-        os.sleep (50);
-	   ms.vscroll(-64);
-        os.sleep (50);
-        ms.click();
-        ms.moveto(1920,1080);
-end
-
---@help kanal_BLOOMBERG_ADRIA
-actions.blma = function()
-        ms.moveto(130,205);
-        os.sleep (500);
-	ms.vscroll(1000);
-        os.sleep (50);
-        ms.vscroll(-67);
-        os.sleep (50);
-        ms.click();
-        ms.moveto(1920,1080);
-end
-
---@help kanal_RTS3
-actions.rts3 = function()
-        ms.moveto(130,205);
-        os.sleep (500);
-	   ms.vscroll(1000);
-        os.sleep (50);
-	   ms.vscroll(-70);
+	   ms.vscroll(-54);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -416,55 +356,7 @@ actions.redtv = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-	   ms.vscroll(-73);
-        os.sleep (50);
-        ms.click();
-        ms.moveto(1920,1080);
-end
-
---@help kanal_RTL_CRO
-actions.rtlcro = function()
-        ms.moveto(130,205);
-        os.sleep (500);
-	   ms.vscroll(1000);
-        os.sleep (50);
-	   ms.vscroll(-76);
-        os.sleep (50);
-        ms.click();
-        ms.moveto(1920,1080);
-end
-
---@help kanal_NOVA_HR
-actions.novahr = function()
-        ms.moveto(130,205);
-        os.sleep (500);
-	   ms.vscroll(1000);
-        os.sleep (50);
-	   ms.vscroll(-80);
-        os.sleep (50);
-        ms.click();
-        ms.moveto(1920,1080);
-end
-
---@help kanal_UNA
-actions.una = function()
-        ms.moveto(130,205);
-        os.sleep (500);
-	   ms.vscroll(1000);
-        os.sleep (50);
-	   ms.vscroll(-83);
-        os.sleep (50);
-        ms.click();
-        ms.moveto(1920,1080);
-end
-
---@help kanal_STUDIO_B
-actions.studiob = function()
-        ms.moveto(130,205);
-        os.sleep (500);
-	   ms.vscroll(1000);
-        os.sleep (50);
-	   ms.vscroll(-86);
+	   ms.vscroll(-58);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -476,7 +368,7 @@ actions.star = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-	   ms.vscroll(-90);
+	   ms.vscroll(-61);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -488,7 +380,7 @@ actions.starlife = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-	   ms.vscroll(-93);
+	   ms.vscroll(-64);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -500,7 +392,7 @@ actions.starcrime = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-	   ms.vscroll(-96);
+	   ms.vscroll(-67);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -512,7 +404,7 @@ actions.starmovies = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-	   ms.vscroll(-99);
+	   ms.vscroll(-70);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -524,7 +416,7 @@ actions.sstv = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-	   ms.vscroll(-103);
+	   ms.vscroll(-74);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -536,7 +428,7 @@ actions.sstv2 = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-	   ms.vscroll(-106);
+	   ms.vscroll(-77);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -548,175 +440,7 @@ actions.sstv3 = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-	   ms.vscroll(-109);
-        os.sleep (50);
-        ms.click();
-        ms.moveto(1920,1080);
-end
-
---@help kanal_DIVA
-actions.diva = function()
-        ms.moveto(130,205);
-        os.sleep (500);
-	   ms.vscroll(1000);
-        os.sleep (50);
-	   ms.vscroll(-112);
-        os.sleep (50);
-        ms.click();
-        ms.moveto(1920,1080);
-end
-
---@help kanal_N_SERIES
-actions.nseries = function()
-	   ms.moveto(130,205);
-        os.sleep (500);
-	   ms.vscroll(1000);
-        os.sleep (50);
-        ms.vscroll(-115);
-        os.sleep (50);
-        ms.click();
-        ms.moveto(1920,1080);
-end
-
---@help kanal_VIASAT_KINO
-actions.vk = function()
-	   ms.moveto(130,205);
-        os.sleep (500);
-	   ms.vscroll(1000);
-        os.sleep (50);
-        ms.vscroll(-118);
-        os.sleep (50);
-        ms.click();
-        ms.moveto(1920,1080);
-end
-
---@help kanal_AMC_HD
-actions.amchd = function()
-        ms.moveto(130,205);
-        os.sleep (500);
-	   ms.vscroll(1000);
-        os.sleep (50);
-	   ms.vscroll(-121);
-        os.sleep (50);
-        ms.click();
-        ms.moveto(1920,1080);
-end
-
---@help kanal_EPIC_DRAMA
-actions.epicdrama = function()
-        ms.moveto(130,205);
-        os.sleep (500);
-	   ms.vscroll(1000);
-        os.sleep (50);
-	   ms.vscroll(-124);
-        os.sleep (50);
-        ms.click();
-        ms.moveto(1920,1080);
-end
-
---@help kanal_AXN
-actions.axn = function()
-        ms.moveto(130,205);
-        os.sleep (500);
-	   ms.vscroll(1000);
-        os.sleep (50);
-	   ms.vscroll(-127);
-        os.sleep (50);
-        ms.click();
-        ms.moveto(1920,1080);
-end
-
---@help kanal_AXN_SPIN
-actions.axnspin = function()
-        ms.moveto(130,205);
-        os.sleep (500);
-	   ms.vscroll(1000);
-        os.sleep (50);
-	   ms.vscroll(-131);
-        os.sleep (50);
-        ms.click();
-        ms.moveto(1920,1080);
-end
-
---@help kanal_FILMBOXPLUS_HITS
-actions.fbphits = function()
-        ms.moveto(130,205);
-        os.sleep (500);
-	   ms.vscroll(1000);
-        os.sleep (50);
-	   ms.vscroll(-134);
-        os.sleep (50);
-        ms.click();
-        ms.moveto(1920,1080);
-end
-
---@help kanal_FILMBOXPLUS_EMOTION
-actions.fbpemotion = function()
-	   ms.moveto(130,205);
-        os.sleep (500);
-	   ms.vscroll(1000);
-        os.sleep (50);
-        ms.vscroll(-137);
-        os.sleep (50);
-        ms.click();
-        ms.moveto(1920,1080);
-end
-
---@help kanal_FILMBOXPLUS_LOVEANDCRIME
-actions.fbplovecrime = function()
-	   ms.moveto(130,205);
-        os.sleep (500);
-	   ms.vscroll(1000);
-        os.sleep (50);
-        ms.vscroll(-140);
-        os.sleep (50);
-        ms.click();
-        ms.moveto(1920,1080);
-end
-
---@help kanal_DIZI
-actions.dizi = function()
-	   ms.moveto(130,205);
-        os.sleep (500);
-	   ms.vscroll(1000);
-        os.sleep (50);
-        ms.vscroll(-144);
-        os.sleep (50);
-        ms.click();
-        ms.moveto(1920,1080);
-end
-
---@help kanal_CINEMANIA
-actions.cinemania = function()
-        ms.moveto(130,205);
-        os.sleep (500);
-	   ms.vscroll(1000);
-        os.sleep (50);
-	   ms.vscroll(-147);
-        os.sleep (50);
-        ms.click();
-        ms.moveto(1920,1080);
-end
-
---@help kanal_CINESTAR_PREMIERE1
-actions.cp1 = function()
-	   ms.moveto(130,205);
-        os.sleep (500);
-	   ms.vscroll(1000);
-        os.sleep (50);
-        ms.vscroll(-150);
-        os.sleep (50);
-        ms.click();
-        ms.moveto(1920,1080);
-end
-
---@help kanal_CINESTAR_PREMIERE2
-actions.cp2 = function()
-	   ms.moveto(130,205);
-        os.sleep (500);
-	   ms.vscroll(1000);
-        os.sleep (50);
-        ms.vscroll(-153);
+	   ms.vscroll(-80);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -728,7 +452,7 @@ actions.ctv2 = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-156);
+        ms.vscroll(-83);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -740,7 +464,7 @@ actions.cinact = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-159);
+        ms.vscroll(-86);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -752,7 +476,7 @@ actions.cinfnt = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-162);
+        ms.vscroll(-90);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -764,7 +488,163 @@ actions.cincmd = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-166);
+        ms.vscroll(-93);
+        os.sleep (50);
+        ms.click();
+        ms.moveto(1920,1080);
+end
+
+--@help kanal_CINESTAR_PREMIERE1
+actions.cp1 = function()
+	   ms.moveto(130,205);
+        os.sleep (500);
+	   ms.vscroll(1000);
+        os.sleep (50);
+        ms.vscroll(-96);
+        os.sleep (50);
+        ms.click();
+        ms.moveto(1920,1080);
+end
+
+--@help kanal_CINESTAR_PREMIERE2
+actions.cp2 = function()
+	   ms.moveto(130,205);
+        os.sleep (500);
+	   ms.vscroll(1000);
+        os.sleep (50);
+        ms.vscroll(-99);
+        os.sleep (50);
+        ms.click();
+        ms.moveto(1920,1080);
+end
+
+--@help kanal_DIVA
+actions.diva = function()
+        ms.moveto(130,205);
+        os.sleep (500);
+	   ms.vscroll(1000);
+        os.sleep (50);
+	   ms.vscroll(-102);
+        os.sleep (50);
+        ms.click();
+        ms.moveto(1920,1080);
+end
+
+--@help kanal_VIASAT_KINO
+actions.vk = function()
+	   ms.moveto(130,205);
+        os.sleep (500);
+	   ms.vscroll(1000);
+        os.sleep (50);
+        ms.vscroll(-106);
+        os.sleep (50);
+        ms.click();
+        ms.moveto(1920,1080);
+end
+
+--@help kanal_AMC_HD
+actions.amchd = function()
+        ms.moveto(130,205);
+        os.sleep (500);
+	   ms.vscroll(1000);
+        os.sleep (50);
+	   ms.vscroll(-109);
+        os.sleep (50);
+        ms.click();
+        ms.moveto(1920,1080);
+end
+
+--@help kanal_EPIC_DRAMA
+actions.epicdrama = function()
+        ms.moveto(130,205);
+        os.sleep (500);
+	   ms.vscroll(1000);
+        os.sleep (50);
+	   ms.vscroll(-112);
+        os.sleep (50);
+        ms.click();
+        ms.moveto(1920,1080);
+end
+
+--@help kanal_AXN
+actions.axn = function()
+        ms.moveto(130,205);
+        os.sleep (500);
+	   ms.vscroll(1000);
+        os.sleep (50);
+	   ms.vscroll(-115);
+        os.sleep (50);
+        ms.click();
+        ms.moveto(1920,1080);
+end
+
+--@help kanal_AXN_SPIN
+actions.axnspin = function()
+        ms.moveto(130,205);
+        os.sleep (500);
+	   ms.vscroll(1000);
+        os.sleep (50);
+	   ms.vscroll(-118);
+        os.sleep (50);
+        ms.click();
+        ms.moveto(1920,1080);
+end
+
+--@help kanal_N_SERIES
+actions.nseries = function()
+	   ms.moveto(130,205);
+        os.sleep (500);
+	   ms.vscroll(1000);
+        os.sleep (50);
+        ms.vscroll(-122);
+        os.sleep (50);
+        ms.click();
+        ms.moveto(1920,1080);
+end
+
+--@help kanal_FILMBOXPLUS_HITS
+actions.fbphits = function()
+        ms.moveto(130,205);
+        os.sleep (500);
+	   ms.vscroll(1000);
+        os.sleep (50);
+	   ms.vscroll(-125);
+        os.sleep (50);
+        ms.click();
+        ms.moveto(1920,1080);
+end
+
+--@help kanal_FILMBOXPLUS_EMOTION
+actions.fbpemotion = function()
+	   ms.moveto(130,205);
+        os.sleep (500);
+	   ms.vscroll(1000);
+        os.sleep (50);
+        ms.vscroll(-128);
+        os.sleep (50);
+        ms.click();
+        ms.moveto(1920,1080);
+end
+
+--@help kanal_FILMBOXPLUS_LOVEANDCRIME
+actions.fbplovecrime = function()
+	   ms.moveto(130,205);
+        os.sleep (500);
+	   ms.vscroll(1000);
+        os.sleep (50);
+        ms.vscroll(-131);
+        os.sleep (50);
+        ms.click();
+        ms.moveto(1920,1080);
+end
+
+--@help kanal_DIZI
+actions.dizi = function()
+	   ms.moveto(130,205);
+        os.sleep (500);
+	   ms.vscroll(1000);
+        os.sleep (50);
+        ms.vscroll(-134);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -776,7 +656,7 @@ actions.pbtv = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-	   ms.vscroll(-169);
+	   ms.vscroll(-138);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -788,7 +668,7 @@ actions.rsk = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-	   ms.vscroll(-172);
+	   ms.vscroll(-141);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -800,7 +680,7 @@ actions.scifi = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-175);
+        ms.vscroll(-144);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -812,19 +692,7 @@ actions.shorts = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-178);
-        os.sleep (50);
-        ms.click();
-        ms.moveto(1920,1080);
-end
-
---@help kanal_HYPE_TV
-actions.hypetv = function()
-	   ms.moveto(130,205);
-        os.sleep (500);
-	   ms.vscroll(1000);
-        os.sleep (50);
-        ms.vscroll(-182);
+        ms.vscroll(-147);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -836,7 +704,7 @@ actions.klasik = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-185);
+        ms.vscroll(-150);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -848,7 +716,31 @@ actions.rtsdr = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-188);
+        ms.vscroll(-154);
+        os.sleep (50);
+        ms.click();
+        ms.moveto(1920,1080);
+end
+
+--@help kanal_HYPE_TV
+actions.hypetv = function()
+	   ms.moveto(130,205);
+        os.sleep (500);
+	   ms.vscroll(1000);
+        os.sleep (50);
+        ms.vscroll(-157);
+        os.sleep (50);
+        ms.click();
+        ms.moveto(1920,1080);
+end
+
+--@help kanal_CINEMANIA
+actions.cinemania = function()
+        ms.moveto(130,205);
+        os.sleep (500);
+	   ms.vscroll(1000);
+        os.sleep (50);
+	   ms.vscroll(-160);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -860,7 +752,7 @@ actions.prvaplus = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-191);
+        ms.vscroll(-163);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -872,7 +764,7 @@ actions.prvalife = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-195);
+        ms.vscroll(-166);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -884,7 +776,7 @@ actions.prvakick = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-198);
+        ms.vscroll(-170);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -896,7 +788,7 @@ actions.prvaworld = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-201);
+        ms.vscroll(-173);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -908,7 +800,7 @@ actions.prvamax = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-204);
+        ms.vscroll(-176);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -920,7 +812,7 @@ actions.prvafiles = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-207);
+        ms.vscroll(-179);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -932,7 +824,7 @@ actions.pinkpremium = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-210);
+        ms.vscroll(-182);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -944,7 +836,7 @@ actions.pinkworldcinema = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-213);
+        ms.vscroll(-186);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -956,7 +848,7 @@ actions.pinkclassic = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-217);
+        ms.vscroll(-189);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -968,7 +860,7 @@ actions.pinkmovies = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-220);
+        ms.vscroll(-192);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -980,7 +872,7 @@ actions.pinkfamily = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-           ms.vscroll(-223);
+           ms.vscroll(-195);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -992,7 +884,7 @@ actions.pinkcommedy = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-226);
+        ms.vscroll(-198);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -1004,7 +896,7 @@ actions.pinkromance = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-230);
+        ms.vscroll(-202);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -1016,7 +908,7 @@ actions.pinkfilm = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-233);
+        ms.vscroll(-205);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -1028,7 +920,7 @@ actions.pinkserije = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-236);
+        ms.vscroll(-208);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -1040,7 +932,7 @@ actions.pinkaction = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-239);
+        ms.vscroll(-211);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -1052,7 +944,7 @@ actions.pinkthriller = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-243);
+        ms.vscroll(-214);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -1064,7 +956,7 @@ actions.pinkwestern = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-246);
+        ms.vscroll(-217);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -1076,7 +968,7 @@ actions.pinkscifi = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-249);
+        ms.vscroll(-220);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -1088,7 +980,7 @@ actions.pinkcrime = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-252);
+        ms.vscroll(-223);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -1100,7 +992,7 @@ actions.pinkhorror = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-256);
+        ms.vscroll(-226);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -1112,7 +1004,7 @@ actions.pinksoap = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-259);
+        ms.vscroll(-229);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -1124,7 +1016,7 @@ actions.hbo = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-262);
+        ms.vscroll(-233);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -1136,7 +1028,7 @@ actions.hbo2 = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-265);
+        ms.vscroll(-236);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -1148,7 +1040,7 @@ actions.hbo3 = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-268);
+        ms.vscroll(-239);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -1160,7 +1052,7 @@ actions.cinemax = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-272);
+        ms.vscroll(-242);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -1172,7 +1064,7 @@ actions.cinemax2 = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-275);
+        ms.vscroll(-245);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -1184,7 +1076,7 @@ actions.arena1x2 = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-278);
+        ms.vscroll(-249);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -1196,7 +1088,7 @@ actions.as1 = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-281);
+        ms.vscroll(-252);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -1208,7 +1100,7 @@ actions.as2 = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-284);
+        ms.vscroll(-255);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -1220,7 +1112,7 @@ actions.as3 = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-288);
+        ms.vscroll(-258);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -1232,7 +1124,7 @@ actions.as4 = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-291);
+        ms.vscroll(-261);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -1244,7 +1136,7 @@ actions.as5 = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-294);
+        ms.vscroll(-265);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -1256,7 +1148,7 @@ actions.as6 = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-297);
+        ms.vscroll(-268);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -1268,7 +1160,7 @@ actions.as7 = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-300);
+        ms.vscroll(-271);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -1280,7 +1172,7 @@ actions.as8 = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-304);
+        ms.vscroll(-274);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -1292,7 +1184,7 @@ actions.as9 = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-307);
+        ms.vscroll(-277);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -1304,7 +1196,7 @@ actions.as10 = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-310);
+        ms.vscroll(-281);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -1316,7 +1208,7 @@ actions.ap1 = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-313);
+        ms.vscroll(-284);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -1328,7 +1220,7 @@ actions.ap2 = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-316);
+        ms.vscroll(-287);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -1340,7 +1232,7 @@ actions.ap3 = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-319);
+        ms.vscroll(-290);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -1352,7 +1244,7 @@ actions.ap4 = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-322);
+        ms.vscroll(-293);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -1364,7 +1256,7 @@ actions.ap5 = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-326);
+        ms.vscroll(-297);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -1376,7 +1268,7 @@ actions.adr = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-329);
+        ms.vscroll(-300);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -1388,7 +1280,7 @@ actions.af = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-332);
+        ms.vscroll(-303);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -1400,7 +1292,7 @@ actions.ats = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-335);
+        ms.vscroll(-306);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -1412,7 +1304,7 @@ actions.es1 = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-338);
+        ms.vscroll(-309);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -1424,7 +1316,7 @@ actions.es2 = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-341);
+        ms.vscroll(-313);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -1436,7 +1328,7 @@ actions.pltv = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-345);
+        ms.vscroll(-316);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -1448,7 +1340,7 @@ actions.ffbox = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-348);
+        ms.vscroll(-319);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -1460,7 +1352,7 @@ actions.ginx = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-351);
+        ms.vscroll(-322);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -1472,7 +1364,7 @@ actions.arenaesp = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-354);
+        ms.vscroll(-325);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -1484,7 +1376,7 @@ actions.nickelodeon = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-357);
+        ms.vscroll(-329);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -1496,7 +1388,7 @@ actions.nickjr = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-360);
+        ms.vscroll(-332);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -1508,7 +1400,7 @@ actions.disney = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-364);
+        ms.vscroll(-335);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -1520,7 +1412,7 @@ actions.disneyjunior = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-367);
+        ms.vscroll(-338);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -1532,7 +1424,7 @@ actions.babytv = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-370);
+        ms.vscroll(-341);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -1544,7 +1436,7 @@ actions.jimjam = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-373);
+        ms.vscroll(-345);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -1556,7 +1448,7 @@ actions.minimax = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-376);
+        ms.vscroll(-348);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -1568,7 +1460,7 @@ actions.nickelodeonhd = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-380);
+        ms.vscroll(-351);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -1580,7 +1472,7 @@ actions.nicktoons = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-383);
+        ms.vscroll(-354);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -1592,7 +1484,7 @@ actions.cartoonito = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-386);
+        ms.vscroll(-357);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -1604,7 +1496,7 @@ actions.cartoonnetwork = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-389);
+        ms.vscroll(-361);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -1616,7 +1508,7 @@ actions.dexy = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-392);
+        ms.vscroll(-364);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -1628,7 +1520,7 @@ actions.kaz = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-396);
+        ms.vscroll(-367);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -1640,7 +1532,7 @@ actions.pkds = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-399);
+        ms.vscroll(-370);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -1652,7 +1544,7 @@ actions.pskds = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-402);
+        ms.vscroll(-373);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -1664,7 +1556,7 @@ actions.idjkds = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-405);
+        ms.vscroll(-377);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -1676,7 +1568,7 @@ actions.pikaboo = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-408);
+        ms.vscroll(-380);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -1688,7 +1580,7 @@ actions.davinci = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-412);
+        ms.vscroll(-383);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -1700,7 +1592,7 @@ actions.history = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-415);
+        ms.vscroll(-386);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -1712,7 +1604,7 @@ actions.viasathistory = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-418);
+        ms.vscroll(-389);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -1724,7 +1616,7 @@ actions.natg = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-421);
+        ms.vscroll(-393);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -1736,7 +1628,7 @@ actions.wild = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-424);
+        ms.vscroll(-396);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -1748,7 +1640,7 @@ actions.bbcearth = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-428);
+        ms.vscroll(-399);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -1760,7 +1652,7 @@ actions.apl = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-431);
+        ms.vscroll(-402);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -1772,7 +1664,7 @@ actions.discovery = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-434);
+        ms.vscroll(-405);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -1784,7 +1676,7 @@ actions.viasatnature = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-437);
+        ms.vscroll(-409);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -1796,7 +1688,7 @@ actions.viasatexplore = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-440);
+        ms.vscroll(-412);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -1808,7 +1700,7 @@ actions.blkntrp = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-444);
+        ms.vscroll(-415);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -1820,7 +1712,7 @@ actions.brainz = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-	   ms.vscroll(-447);
+	   ms.vscroll(-418);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -1832,7 +1724,19 @@ actions.lr = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-450);
+        ms.vscroll(-421);
+        os.sleep (50);
+        ms.click();
+        ms.moveto(1920,1080);
+end
+
+--@help kanal_RTS3
+actions.rts3 = function()
+        ms.moveto(130,205);
+        os.sleep (500);
+	   ms.vscroll(1000);
+        os.sleep (50);
+	   ms.vscroll(-425);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -1844,7 +1748,7 @@ actions.rtsnauka = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-453);
+        ms.vscroll(-428);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -1856,7 +1760,7 @@ actions.rtspolet = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-456);
+        ms.vscroll(-431);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -1868,7 +1772,7 @@ actions.rtstrez = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-460);
+        ms.vscroll(-434);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -1880,7 +1784,7 @@ actions.rtsziv = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-463);
+        ms.vscroll(-437);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -1892,7 +1796,7 @@ actions.history2 = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-466);
+        ms.vscroll(-441);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -1904,7 +1808,7 @@ actions.crimeinv = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-469);
+        ms.vscroll(-444);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -1916,7 +1820,7 @@ actions.id = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-472);
+        ms.vscroll(-447);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -1928,7 +1832,7 @@ actions.vtc = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-476);
+        ms.vscroll(-450);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -1940,7 +1844,7 @@ actions.dox = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-479);
+        ms.vscroll(-453);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -1952,7 +1856,7 @@ actions.pinkpedia = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-482);
+        ms.vscroll(-457);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -1964,7 +1868,19 @@ actions.travelxp = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-485);
+        ms.vscroll(-460);
+        os.sleep (50);
+        ms.click();
+        ms.moveto(1920,1080);
+end
+
+--@help kanal_ZTV
+actions.ztv = function()
+        ms.moveto(130,205);
+        os.sleep (500);
+	ms.vscroll(1000);
+        os.sleep (50);
+        ms.vscroll(-463);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -1976,7 +1892,7 @@ actions.travel = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-488);
+        ms.vscroll(-466);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -1988,7 +1904,7 @@ actions.kitchen24 = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-492);
+        ms.vscroll(-469);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -2000,7 +1916,7 @@ actions.kitchentv = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-	   ms.vscroll(-495);
+	   ms.vscroll(-473);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -2012,7 +1928,7 @@ actions.pinkkuvar = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-498);
+        ms.vscroll(-476);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -2024,7 +1940,7 @@ actions.tlc = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-501);
+        ms.vscroll(-479);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -2036,7 +1952,7 @@ actions.e = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-504);
+        ms.vscroll(-482);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -2048,19 +1964,7 @@ actions.tracesports = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-508);
-        os.sleep (50);
-        ms.click();
-        ms.moveto(1920,1080);
-end
-
---@help kanal_TURIZAM_TV
-actions.ttv = function()
-        ms.moveto(130,205);
-        os.sleep (500);
-	ms.vscroll(1000);
-        os.sleep (50);
-        ms.vscroll(-511);
+        ms.vscroll(-485);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -2072,7 +1976,7 @@ actions.hgtv = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-514);
+        ms.vscroll(-488);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -2084,7 +1988,7 @@ actions.rtlcw = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-	   ms.vscroll(-517);
+	   ms.vscroll(-491);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -2094,9 +1998,9 @@ end
 actions.fashion = function()
         ms.moveto(130,205);
         os.sleep (500);
-	ms.vscroll(1000);
+	   ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-520);
+	   ms.vscroll(-494);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -2108,7 +2012,7 @@ actions.pinkstyle = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-524);
+        ms.vscroll(-497);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -2117,11 +2021,11 @@ end
 --@help kanal_PINK_FASHION
 actions.pinkfashion = function()
         ms.moveto(130,205);
-        os.sleep (500);
+        os.sleep(500)
 	ms.vscroll(1000);
-        os.sleep (50);
-        ms.vscroll(-527);
-        os.sleep (50);
+        os.sleep(500)
+        ms.vscroll(-500);
+        os.sleep(500)
         ms.click();
         ms.moveto(1920,1080);
 end
@@ -2132,7 +2036,7 @@ actions.yachting = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-530);
+        ms.vscroll(-505);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -2144,7 +2048,7 @@ actions.front = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-533);
+        ms.vscroll(-508);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -2156,7 +2060,7 @@ actions.pinkreality = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-536);
+        ms.vscroll(-511);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -2168,7 +2072,7 @@ actions.pinkplus = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-540);
+        ms.vscroll(-514);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -2180,7 +2084,7 @@ actions.pinkworld = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-543);
+        ms.vscroll(-517);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -2192,7 +2096,7 @@ actions.haha = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-546);
+        ms.vscroll(-521);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -2204,7 +2108,7 @@ actions.lol = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-549);
+        ms.vscroll(-524);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -2216,7 +2120,7 @@ actions.pinkzabava = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-552);
+        ms.vscroll(-527);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -2228,55 +2132,31 @@ actions.ktv = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-556);
+        ms.vscroll(-530);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
 end
 
---@help kanal_SREMSKA_TV
-actions.sremskatv = function()
+--@help kanal_INFORMER_TV
+actions.infrmtv = function()
         ms.moveto(130,205);
         os.sleep (500);
-	ms.vscroll(1000);
+	   ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-559);
+        ms.vscroll(-533);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
 end
 
---@help kanal_SANTOS
-actions.santos = function()
+--@help kanal_TANJUG
+actions.tanj = function()
         ms.moveto(130,205);
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-562);
-        os.sleep (50);
-        ms.click();
-        ms.moveto(1920,1080);
-end
-
---@help kanal_PANNON_TV
-actions.panontv = function()
-        ms.moveto(130,205);
-        os.sleep (500);
-	ms.vscroll(1000);
-        os.sleep (50);
-        ms.vscroll(-565);
-        os.sleep (50);
-        ms.click();
-        ms.moveto(1920,1080);
-end
-
---@help kanal_K23
-actions.k23 = function()
-        ms.moveto(130,205);
-        os.sleep (500);
-	ms.vscroll(1000);
-        os.sleep (50);
-        ms.vscroll(-568);
+        ms.vscroll(-537);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -2288,7 +2168,7 @@ actions.nstv = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-572);
+        ms.vscroll(-540);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -2300,7 +2180,7 @@ actions.tvp = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-575);
+        ms.vscroll(-543);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -2312,7 +2192,7 @@ actions.sattv = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-578);
+        ms.vscroll(-546);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -2324,7 +2204,7 @@ actions.belleamie = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-581);
+        ms.vscroll(-549);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -2336,7 +2216,7 @@ actions.palma = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-	   ms.vscroll(-584);
+	   ms.vscroll(-553);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -2348,7 +2228,7 @@ actions.zona = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-588);
+        ms.vscroll(-556);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -2360,7 +2240,7 @@ actions.agrotv = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-591);
+        ms.vscroll(-559);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -2372,7 +2252,7 @@ actions.v5 = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-594);
+        ms.vscroll(-562);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -2384,7 +2264,19 @@ actions.vaplus = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-597);
+        ms.vscroll(-565);
+        os.sleep (50);
+        ms.click();
+        ms.moveto(1920,1080);
+end
+
+--@help kanal_TV_MACVA
+actions.macva = function()
+        ms.moveto(130,205);
+        os.sleep (500);
+	ms.vscroll(1000);
+        os.sleep (50);
+        ms.vscroll(-569);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -2396,7 +2288,7 @@ actions.tvas = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-600);
+        ms.vscroll(-572);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -2408,7 +2300,7 @@ actions.kragujevac = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-604);
+        ms.vscroll(-575);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -2420,7 +2312,7 @@ actions.krusevac = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-607);
+        ms.vscroll(-578);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -2432,7 +2324,7 @@ actions.jefimija = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-610);
+        ms.vscroll(-581);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -2444,7 +2336,7 @@ actions.tvpluskrusevac = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-613);
+        ms.vscroll(-585);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -2456,7 +2348,7 @@ actions.tv5uzice = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-616);
+        ms.vscroll(-588);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -2468,7 +2360,7 @@ actions.most = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-620);
+        ms.vscroll(-591);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -2480,7 +2372,7 @@ actions.melos = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-623);
+        ms.vscroll(-594);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -2492,7 +2384,7 @@ actions.trst = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-626);
+        ms.vscroll(-597);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -2504,7 +2396,7 @@ actions.vrb = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-629);
+        ms.vscroll(-601);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -2516,19 +2408,7 @@ actions.k1 = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-632);
-        os.sleep (50);
-        ms.click();
-        ms.moveto(1920,1080);
-end
-
---@help kanal_LESKOVAC
-actions.leskovac = function()
-        ms.moveto(130,205);
-        os.sleep (500);
-	ms.vscroll(1000);
-        os.sleep (50);
-        ms.vscroll(-636);
+        ms.vscroll(-604);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -2540,7 +2420,7 @@ actions.nistv = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-639);
+        ms.vscroll(-607);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -2552,7 +2432,7 @@ actions.novipazar = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-642);
+        ms.vscroll(-610);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -2564,7 +2444,7 @@ actions.san = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-645);
+        ms.vscroll(-613);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -2576,7 +2456,7 @@ actions.soskanal = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-648);
+        ms.vscroll(-617);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -2588,7 +2468,7 @@ actions.dtv = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-651);
+        ms.vscroll(-620);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -2600,7 +2480,7 @@ actions.rtvkv = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-655);
+        ms.vscroll(-623);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -2612,7 +2492,55 @@ actions.lavplus = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-658);
+        ms.vscroll(-626);
+        os.sleep (50);
+        ms.click();
+        ms.moveto(1920,1080);
+end
+
+--@help kanal_SREMSKA_TV
+actions.sremskatv = function()
+        ms.moveto(130,205);
+        os.sleep (500);
+	ms.vscroll(1000);
+        os.sleep (50);
+        ms.vscroll(-629);
+        os.sleep (50);
+        ms.click();
+        ms.moveto(1920,1080);
+end
+
+--@help kanal_SANTOS
+actions.santos = function()
+        ms.moveto(130,205);
+        os.sleep (500);
+	ms.vscroll(1000);
+        os.sleep (50);
+        ms.vscroll(-632);
+        os.sleep (50);
+        ms.click();
+        ms.moveto(1920,1080);
+end
+
+--@help kanal_PANNON_TV
+actions.panontv = function()
+        ms.moveto(130,205);
+        os.sleep (500);
+	ms.vscroll(1000);
+        os.sleep (50);
+        ms.vscroll(-636);
+        os.sleep (50);
+        ms.click();
+        ms.moveto(1920,1080);
+end
+
+--@help kanal_K23
+actions.k23 = function()
+        ms.moveto(130,205);
+        os.sleep (500);
+	ms.vscroll(1000);
+        os.sleep (50);
+        ms.vscroll(-639);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -2624,7 +2552,7 @@ actions.kcn1 = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-	   ms.vscroll(-661);
+	   ms.vscroll(-642);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -2636,7 +2564,19 @@ actions.kcn3 = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-664);
+        ms.vscroll(-645);
+        os.sleep (50);
+        ms.click();
+        ms.moveto(1920,1080);
+end
+
+--@help kanal_STUDIO_B
+actions.studiob = function()
+        ms.moveto(130,205);
+        os.sleep (500);
+	   ms.vscroll(1000);
+        os.sleep (50);
+	   ms.vscroll(-649);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -2648,7 +2588,7 @@ actions.obn = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-667);
+        ms.vscroll(-652);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -2660,7 +2600,7 @@ actions.bn = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-671);
+        ms.vscroll(-655);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -2672,7 +2612,7 @@ actions.bn2 = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-674);
+        ms.vscroll(-658);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -2684,7 +2624,7 @@ actions.hrt1 = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-	   ms.vscroll(-677);
+	   ms.vscroll(-661);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -2696,7 +2636,19 @@ actions.hrt2 = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-	   ms.vscroll(-680);
+	   ms.vscroll(-664);
+        os.sleep (50);
+        ms.click();
+        ms.moveto(1920,1080);
+end
+
+--@help kanal_RTL_CRO
+actions.rtlcro = function()
+        ms.moveto(130,205);
+        os.sleep (500);
+	   ms.vscroll(1000);
+        os.sleep (50);
+	   ms.vscroll(-667);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -2708,7 +2660,19 @@ actions.n1hr = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-	   ms.vscroll(-683);
+	   ms.vscroll(-670);
+        os.sleep (50);
+        ms.click();
+        ms.moveto(1920,1080);
+end
+
+--@help kanal_NOVA_HR
+actions.novahr = function()
+        ms.moveto(130,205);
+        os.sleep (500);
+	   ms.vscroll(1000);
+        os.sleep (50);
+	   ms.vscroll(-673);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -2720,7 +2684,7 @@ actions.novabh = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-	   ms.vscroll(-687);
+	   ms.vscroll(-676);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -2732,7 +2696,7 @@ actions.n1bh = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-	   ms.vscroll(-690);
+	   ms.vscroll(-679);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -2744,7 +2708,7 @@ actions.okanal = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-	   ms.vscroll(-693);
+	   ms.vscroll(-683);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -2756,7 +2720,7 @@ actions.novam = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-	   ms.vscroll(-696);
+	   ms.vscroll(-686);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -2768,7 +2732,7 @@ actions.vijesti = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-	   ms.vscroll(-699);
+	   ms.vscroll(-689);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -2780,7 +2744,7 @@ actions.tve = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-703);
+        ms.vscroll(-692);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -2792,7 +2756,7 @@ actions.mne = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-	   ms.vscroll(-706);
+	   ms.vscroll(-695);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -2804,7 +2768,43 @@ actions.novabg = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-	   ms.vscroll(-709);
+	   ms.vscroll(-699);
+        os.sleep (50);
+        ms.click();
+        ms.moveto(1920,1080);
+end
+
+--@help kanal_EURONEWS
+actions.euronews = function()
+        ms.moveto(130,205);
+        os.sleep (500);
+	ms.vscroll(1000);
+        os.sleep (50);
+        ms.vscroll(-702);
+        os.sleep (50);
+        ms.click();
+        ms.moveto(1920,1080);
+end
+
+--@help kanal_NEWSMAX_BALKANS
+actions.nmb = function()
+        ms.moveto(130,205);
+        os.sleep (500);
+	   ms.vscroll(1000);
+        os.sleep (50);
+	   ms.vscroll(-705);
+        os.sleep (50);
+        ms.click();
+        ms.moveto(1920,1080);
+end
+
+--@help kanal_BLOOMBERG_ADRIA
+actions.blma = function()
+        ms.moveto(130,205);
+        os.sleep (500);
+	ms.vscroll(1000);
+        os.sleep (50);
+        ms.vscroll(-708);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -2816,7 +2816,7 @@ actions.cnn = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-712);
+        ms.vscroll(-711);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -2876,7 +2876,7 @@ actions.ict = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-728);
+        ms.vscroll(-727);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -2936,7 +2936,7 @@ actions.jedanplusjedan = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-744);
+        ms.vscroll(-743);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -2996,7 +2996,7 @@ actions.m1 = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-760);
+        ms.vscroll(-759);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -3054,9 +3054,9 @@ end
 actions.dorcel = function()
         ms.moveto(130,205);
         os.sleep (500);
-	ms.vscroll(1000);
+	   ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-776);
+	   ms.vscroll(-833);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -3068,7 +3068,7 @@ actions.dusk = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-779);
+        ms.vscroll(-836);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -3080,7 +3080,7 @@ actions.private = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-782);
+        ms.vscroll(-839);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -3092,7 +3092,7 @@ actions.brazzers = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-785);
+        ms.vscroll(-843);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -3104,7 +3104,7 @@ actions.hustlerhd = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-788);
+        ms.vscroll(-846);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -3116,7 +3116,7 @@ actions.hustlertv = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-792);
+        ms.vscroll(-849);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -3128,7 +3128,7 @@ actions.redlight = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-795);
+        ms.vscroll(-852);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -3140,7 +3140,7 @@ actions.hustlerblue = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-798);
+        ms.vscroll(-855);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -3152,7 +3152,7 @@ actions.realk = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-801);
+        ms.vscroll(-858);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -3164,7 +3164,7 @@ actions.er1 = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-804);
+        ms.vscroll(-862);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -3176,7 +3176,7 @@ actions.er2 = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-808);
+        ms.vscroll(-865);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -3188,7 +3188,7 @@ actions.er3 = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-811);
+        ms.vscroll(-868);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -3200,7 +3200,7 @@ actions.er4 = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-814);
+        ms.vscroll(-871);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -3212,7 +3212,7 @@ actions.er5 = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-817);
+        ms.vscroll(-874);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -3224,7 +3224,7 @@ actions.er6 = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-820);
+        ms.vscroll(-877);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -3236,7 +3236,7 @@ actions.er7 = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-824);
+        ms.vscroll(-881);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -3248,7 +3248,7 @@ actions.er8 = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-827);
+        ms.vscroll(-884);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -3260,7 +3260,7 @@ actions.mtv = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-830);
+        ms.vscroll(-887);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -3272,7 +3272,7 @@ actions.idjtv = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-	   ms.vscroll(-833);
+	   ms.vscroll(-890);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -3284,7 +3284,7 @@ actions.traceurban = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-836);
+        ms.vscroll(-893);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -3296,7 +3296,7 @@ actions.marquee = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-840);
+        ms.vscroll(-896);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -3308,7 +3308,7 @@ actions.clubtv = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-843);
+        ms.vscroll(-899);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -3320,7 +3320,7 @@ actions.reveltv = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-846);
+        ms.vscroll(-902);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -3332,7 +3332,7 @@ actions.rtsmuz = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-849);
+        ms.vscroll(-906);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -3344,7 +3344,7 @@ actions.iconcerts = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-852);
+        ms.vscroll(-909);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -3356,7 +3356,7 @@ actions.toxic = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-856);
+        ms.vscroll(-912);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -3368,7 +3368,7 @@ actions.pinknroll = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-859);
+        ms.vscroll(-915);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -3380,7 +3380,7 @@ actions.rtskolo = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-862);
+        ms.vscroll(-918);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -3392,7 +3392,7 @@ actions.grand = function()
         os.sleep (500);
 	   ms.vscroll(1000);
         os.sleep (50);
-	   ms.vscroll(-865);
+	   ms.vscroll(-921);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -3404,7 +3404,7 @@ actions.grand2 = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-868);
+        ms.vscroll(-925);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -3416,7 +3416,7 @@ actions.grandn = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-872);
+        ms.vscroll(-928);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -3428,7 +3428,7 @@ actions.pinkfolk1 = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-875);
+        ms.vscroll(-931);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -3440,7 +3440,7 @@ actions.pinkextra = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-878);
+        ms.vscroll(-934);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -3452,7 +3452,7 @@ actions.pinkshow = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-881);
+        ms.vscroll(-937);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -3464,7 +3464,7 @@ actions.kcn2 = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-884);
+        ms.vscroll(-940);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -3476,7 +3476,7 @@ actions.cmctv = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-887);
+        ms.vscroll(-944);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -3488,7 +3488,7 @@ actions.pinkfolk2 = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-890);
+        ms.vscroll(-947);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -3500,7 +3500,7 @@ actions.pinkhits = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-893);
+        ms.vscroll(-950);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -3512,7 +3512,7 @@ actions.pinkhits2 = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-896);
+        ms.vscroll(-953);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -3524,7 +3524,7 @@ actions.bravo = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-900);
+        ms.vscroll(-956);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -3536,7 +3536,7 @@ actions.cityplay = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-906);
+        ms.vscroll(-959);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -3548,7 +3548,7 @@ actions.pinkmusic = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-906);
+        ms.vscroll(-962);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -3560,7 +3560,7 @@ actions.pinkmusic2 = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-906);
+        ms.vscroll(-965);
         os.sleep (50);
         ms.click();
         ms.moveto(1920,1080);
@@ -3572,7 +3572,7 @@ actions.pinkkoncert = function()
         os.sleep (500);
 	ms.vscroll(1000);
         os.sleep (50);
-        ms.vscroll(-906);
+        ms.vscroll(-968);
         os.sleep (50);
         ms.moveto(130,970);
         os.sleep (50);
